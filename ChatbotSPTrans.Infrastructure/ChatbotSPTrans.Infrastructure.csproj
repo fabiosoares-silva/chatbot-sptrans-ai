@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ChatbotSPTrans.Domain\ChatbotSPTrans.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
